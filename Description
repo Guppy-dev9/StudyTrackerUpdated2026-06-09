@@ -1,0 +1,12 @@
+Features:
+Timer - Stop watch
+Timer - Pomodoro
+
+Stats display -
+    Total hours working filled into calendar
+End of Month -
+    Total hours worked out of a normal working day for the month
+    Hours worked / "avg working hours" for the month
+    Feb = 160h
+    30 = 176h
+    31 = 184h
